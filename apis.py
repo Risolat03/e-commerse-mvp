@@ -1,0 +1,2 @@
+BOT_TOKEN = '7704331763:AAFJEg4Dv8H4441a2B0c2w04wgGZSlrFKEg'
+BASE_URL = 'https://dummyjson.com'
